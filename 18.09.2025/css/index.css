@@ -1,0 +1,224 @@
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+header {
+  background-color: #333;
+  color: #fff;
+  padding: 1rem;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo h1 {
+  margin-left: 10px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+}
+
+nav li {
+  margin-right: 20px;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+}
+
+nav a:hover {
+  border-bottom: 2px solid #fff;
+}
+/* Gaya untuk Hero Section */
+.hero-section {
+  background-image: url("https://images.unsplash.com/photo-1542640244-7e672d6cef4e?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8amFwYW5lc2UlMjB3YWxscGFwZXJ8ZW58MHx8MHx8fDA%3D");
+  background-size: cover;
+  background-position: center;
+  height: 500px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+}
+
+.hero-content {
+  text-align: center;
+}
+
+.hero-content h3 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.hero-content p {
+  font-size: 1.2rem;
+  color: #ccc;
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+.rounded-btn {
+  background-color: #333;
+  color: #fff;
+  padding: 1rem 2rem;
+  border: none;
+  border-radius: 50px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.rounded-btn:hover {
+  background-color: #555;
+}
+.slider-container{
+    text-align: center;
+    background-color: #e0e0e0;
+}
+
+  .slider-container {
+      position: relative;
+      width: 100%;
+      overflow: hidden;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .slider-track {
+      display: flex;
+      width: calc(200%); /* untuk looping */
+      animation: scroll 20s linear infinite;
+    }
+
+    .slide {
+      flex: 0 0 16.66%; /* 6 item dalam satu baris */
+      max-width: 16.66%;
+      box-sizing: border-box;
+      padding: 10px;
+      text-align: center;
+    }
+
+    .slide img {
+      width: 50%;
+      aspect-ratio: 1 / 1; /* supaya kotak 1:1 */
+      object-fit: cover;
+      border-radius: 12px;
+      box-shadow: rgba(0, 0, 0, 0.425) 0px 0px 20px;
+    }
+
+    .slide p {
+      margin: 5px 0 0;
+      font-size: 14px;
+      font-weight: bold;
+    }
+
+    .slide span {
+      font-size: 12px;
+      color: #666;
+    }
+
+    @keyframes scroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+/* Gaya untuk Testimony Section */
+.testimony-section {
+  padding: 2rem;
+  height: 500px;
+  text-align: center;
+}
+
+.testimony-section h3 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.testimony-grid {
+  display: grid;
+  margin-top: 50px;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+}
+
+.testimony-item {
+  margin-top: 20px;
+  text-align: center;
+  background-color: #f9f9f9;
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.testimony-item img {
+  width: 200px;
+  height: 200px;
+  margin-top: -50px;
+  border-radius: 5%;
+  margin-bottom: 1rem;
+}
+
+.testimony-item h4 {
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+
+.testimony-item p {
+  color: #666;
+  font-size: 1rem;
+  margin: 0;
+}
+/* Gaya untuk Footer */
+footer {
+  background-color: #333;
+  color: #fff;
+  padding: 2rem;
+}
+
+.footer-left h3 {
+  margin: 0;
+}
+
+.footer-left p {
+  font-size: 0.9rem;
+  color: #ccc;
+}
+
+.footer-right {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.footer-grid h4 {
+  font-size: 1rem;
+  margin-bottom: 1rem;
+}
+
+.footer-grid ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-grid li {
+  margin-bottom: 0.5rem;
+}
+
+.footer-grid a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.footer-grid a:hover {
+  border-bottom: 1px solid #fff;
+}
+.footer-botom-reserved {
+  font-size: 16px;
+}
